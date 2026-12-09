@@ -477,3 +477,5 @@ if __name__ == "__main__":
         print("\nНепредвиденная ошибка в run.py:", e)
         traceback.print_exc()
         sys.exit(1)
+
+

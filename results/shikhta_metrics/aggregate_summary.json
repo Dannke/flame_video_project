@@ -1,29 +1,29 @@
 {
-  "generated_at": "2025-10-17T13:15:52.235725",
+  "generated_at": "2026-02-23T15:18:18.914544",
   "videos": [
     {
       "video": "1video",
       "frames": 420,
-      "left_mean": 44.856482059987236,
-      "right_mean": 55.143517940012764,
+      "left_mean": 44.94078309018055,
+      "right_mean": 55.05921690981945,
       "perspective": true
     },
     {
       "video": "2video",
       "frames": 872,
-      "left_mean": 56.26129936816888,
-      "right_mean": 43.73870063183113,
+      "left_mean": 56.36476852949014,
+      "right_mean": 43.63523147050985,
       "perspective": true
     },
     {
       "video": "3video",
       "frames": 344,
-      "left_mean": 67.21991980774908,
-      "right_mean": 32.78008019225092,
+      "left_mean": 67.17072014836832,
+      "right_mean": 32.82927985163169,
       "perspective": true
     }
   ],
-  "avg_left": 56.11256707863507,
-  "avg_right": 43.88743292136494,
+  "avg_left": 56.158757256013,
+  "avg_right": 43.841242743987,
   "perspective_count": 3
 }

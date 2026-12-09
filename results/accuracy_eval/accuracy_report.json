@@ -1,0 +1,49 @@
+{
+  "total_frames_evaluated": 1,
+  "overall": {
+    "iou": 0.3352,
+    "precision": 0.4001,
+    "recall": 0.6738,
+    "f1": 0.502,
+    "pixel_accuracy": 0.9288
+  },
+  "per_video": {
+    "1video": {
+      "frames_evaluated": 1,
+      "iou": {
+        "mean": 0.3352,
+        "std": 0.0
+      },
+      "precision": {
+        "mean": 0.4001,
+        "std": 0.0
+      },
+      "recall": {
+        "mean": 0.6738,
+        "std": 0.0
+      },
+      "f1": {
+        "mean": 0.502,
+        "std": 0.0
+      },
+      "pixel_accuracy": {
+        "mean": 0.9288,
+        "std": 0.0
+      }
+    }
+  },
+  "per_frame": [
+    {
+      "iou": 0.3352,
+      "precision": 0.4001,
+      "recall": 0.6738,
+      "f1": 0.502,
+      "pixel_accuracy": 0.9288,
+      "tp": 19185,
+      "fp": 28770,
+      "fn": 9287,
+      "tn": 477286,
+      "frame": "frame_000200"
+    }
+  ]
+}
